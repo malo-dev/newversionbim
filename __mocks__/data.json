@@ -1,0 +1,180 @@
+{
+  "companies": [
+    {
+      "id": "cmp_001",
+      "name": "Hotel Lumière",
+      "category": "Hôtellerie",
+      "logo": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=200",
+      "rating": 4.6,
+      "location": "Cotonou, Bénin",
+      "description": "Hôtel de luxe au cœur de Cotonou avec vue sur l'océan",
+      "hours": "24h/24",
+      "phone": "+229 21 30 25 00",
+      "email": "contact@hotellumiere.bj",
+      "products": [
+        {
+          "id": "p_100",
+          "title": "Chambre Standard",
+          "description": "Chambre confortable avec climatisation, WiFi gratuit et petit-déjeuner inclus",
+          "priceBIM": 50,
+          "images": ["https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400"]
+        },
+        {
+          "id": "p_101",
+          "title": "Suite Deluxe",
+          "description": "Suite spacieuse avec balcon vue mer, minibar et service en chambre",
+          "priceBIM": 120,
+          "images": ["https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=400"]
+        }
+      ]
+    },
+    {
+      "id": "cmp_002",
+      "name": "Restaurant Saveurs d'Afrique",
+      "category": "Restaurant",
+      "logo": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=200",
+      "rating": 4.8,
+      "location": "Porto-Novo, Bénin",
+      "description": "Cuisine africaine authentique dans un cadre traditionnel",
+      "hours": "11h00 - 23h00",
+      "phone": "+229 20 21 30 40",
+      "email": "info@saveursafrique.bj",
+      "products": [
+        {
+          "id": "p_200",
+          "title": "Menu Traditionnel",
+          "description": "Plat principal + accompagnement + boisson locale",
+          "priceBIM": 15,
+          "images": ["https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400"]
+        }
+      ]
+    },
+    {
+      "id": "cmp_003",
+      "name": "Station Total Énergie",
+      "category": "Station services",
+      "logo": "https://images.unsplash.com/photo-1545558014-8692077e9b5c?w=200",
+      "rating": 4.2,
+      "location": "Parakou, Bénin",
+      "description": "Station-service moderne avec boutique et services auto",
+      "hours": "06h00 - 22h00",
+      "phone": "+229 23 61 20 15",
+      "email": "parakou@totalenergies.bj",
+      "products": [
+        {
+          "id": "p_300",
+          "title": "Essence Super",
+          "description": "Carburant de qualité premium",
+          "priceBIM": 1.2,
+          "images": ["https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=400"]
+        }
+      ]
+    },
+    {
+      "id": "cmp_004",
+      "name": "Air Bénin",
+      "category": "Aviation",
+      "logo": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=200",
+      "rating": 4.4,
+      "location": "Aéroport de Cotonou",
+      "description": "Compagnie aérienne nationale du Bénin",
+      "hours": "05h00 - 23h00",
+      "phone": "+229 21 30 10 90",
+      "email": "reservations@airbenin.bj",
+      "products": [
+        {
+          "id": "p_400",
+          "title": "Vol Cotonou-Abidjan",
+          "description": "Vol direct vers Abidjan, bagages inclus",
+          "priceBIM": 250,
+          "images": ["https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=400"]
+        }
+      ]
+    }
+  ],
+  "categories": [
+    { "id": "cat_001", "name": "Hôtellerie", "icon": "🏨", "color": "#FF6B6B" },
+    { "id": "cat_002", "name": "Restaurant", "icon": "🍽️", "color": "#4ECDC4" },
+    { "id": "cat_003", "name": "Station services", "icon": "⛽", "color": "#45B7D1" },
+    { "id": "cat_004", "name": "Aviation", "icon": "✈️", "color": "#96CEB4" },
+    { "id": "cat_005", "name": "Commerce", "icon": "🛍️", "color": "#FFEAA7" },
+    { "id": "cat_006", "name": "Santé", "icon": "🏥", "color": "#DDA0DD" }
+  ],
+  "ads": [
+    {
+      "id": "ad_001",
+      "title": "Offre Spéciale Hôtel",
+      "description": "Réduction de 20% sur toutes les réservations",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=400",
+      "companyId": "cmp_001",
+      "productId": "p_100",
+      "active": true
+    },
+    {
+      "id": "ad_002",
+      "title": "Menu du Chef",
+      "description": "Découvrez notre nouveau menu traditionnel",
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=400",
+      "companyId": "cmp_002",
+      "productId": "p_200",
+      "active": true
+    }
+  ],
+  "users": [
+    {
+      "id": "user_001",
+      "name": "Sam Smith",
+      "email": "sam.smith@example.com",
+      "avatar": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200",
+      "phone": "+229 97 12 34 56",
+      "isSubscribed": true,
+      "subscriptionExpiry": "2025-12-31",
+      "walletBalance": 134.876,
+      "currency": "BIM"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx_001",
+      "userId": "user_001",
+      "type": "recharge",
+      "amount": 100,
+      "description": "Recharge au bureau",
+      "date": "2025-08-25T10:30:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_002",
+      "userId": "user_001",
+      "type": "payment",
+      "amount": -25,
+      "description": "Paiement Restaurant Saveurs d'Afrique",
+      "date": "2025-08-28T14:15:00Z",
+      "status": "completed"
+    },
+    {
+      "id": "tx_003",
+      "userId": "user_001",
+      "type": "bonus",
+      "amount": 5.876,
+      "description": "Bonus carburant - 45L",
+      "date": "2025-08-29T09:20:00Z",
+      "status": "completed"
+    }
+  ],
+  "subscriptionPlans": [
+    {
+      "id": "plan_001",
+      "name": "Abonnement Annuel",
+      "priceBIM": 5,
+      "priceUSD": 5,
+      "duration": "12 months",
+      "benefits": [
+        "Réductions exclusives",
+        "Bonus carburant",
+        "Assurance santé de base",
+        "Support prioritaire"
+      ]
+    }
+  ]
+}
